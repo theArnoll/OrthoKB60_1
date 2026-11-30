@@ -51,3 +51,5 @@ https://zmk.dev/docs/keymaps/list-of-keycodes#editing
 ## AI usage
 
 The code about AE, OE, UE, ES and cross-platform umlaut solution are generated or assisted by Gemini on Google AI Studio with paid API key.
+
+The happened on the 23th GitHub Action build (or 22th commit) is assisted by Gemini 4 Carbon on Google AI Studio with paid API key.

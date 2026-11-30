@@ -9,8 +9,11 @@ choice ZMK_HID_REPORT_TYPE
     default ZMK_HID_REPORT_TYPE_NKRO
 endchoice
 
-config ZMK_BLE
-    bool
+# config ZMK_BLE
+#     bool
+#     default y
+
+config SPI
     default y
 
 endif
