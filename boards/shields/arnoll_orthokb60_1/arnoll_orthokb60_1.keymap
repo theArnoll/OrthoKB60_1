@@ -22,7 +22,7 @@
 
 #define UMLAUT_COMBO(name, k1, k2, bind, lyr) \
     combo_##name { \
-        timeout-ms = <40>;\
+        timeout-ms = <20>;\
         key-positions = <k1 k2>;\
         bindings = <bind>;\
         layers = <lyr>;\
