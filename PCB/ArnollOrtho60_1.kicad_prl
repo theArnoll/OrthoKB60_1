@@ -49,9 +49,7 @@
       "drc_exclusions",
       "locked_item_shadows",
       "conflict_shadows",
-      "shapes",
-      "board_outline_area",
-      "ly_points"
+      "shapes"
     ],
     "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
     "zone_display_mode": 0
@@ -94,12 +92,12 @@
     "col_widths": [
       64,
       58,
-      48,
-      60,
-      60,
-      60,
-      82,
-      60,
+      51,
+      63,
+      63,
+      63,
+      85,
+      63,
       42,
       1299
     ],
