@@ -228,7 +228,6 @@
             bindings = <&kp GRAVE>;
             layers = < 0 1 2 3 4 5 6 >;
         };
-        };
 
         graveComboHorizontal { 
             timeout-ms = <40>;
