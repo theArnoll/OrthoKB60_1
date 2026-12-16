@@ -9,6 +9,9 @@ choice ZMK_HID_REPORT_TYPE
     default ZMK_HID_REPORT_TYPE_NKRO
 endchoice
 
+config ZMK_HID_KEYBOARD_NKRO_EXTENDED_REPORT
+    default y
+
 # config ZMK_BLE
 #     bool
 #     default y
