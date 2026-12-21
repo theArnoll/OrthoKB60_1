@@ -28,6 +28,14 @@
         layers = <lyr>;\
     };
 
+#define FKey_COMBO(name, k1, k2, bind, lyr) \
+    combo_##name { \
+        timeout-ms = <20>;\
+        key-positions = <k1 k2>;\
+        bindings = <bind>;\
+        layers = <lyr>;\
+    };
+
 &kscan0 {
     debounce-press-ms = <1>;
     debounce-release-ms = <1>;
@@ -235,6 +243,33 @@
             bindings = <&kp GRAVE>;
             layers = < 0 1 2 3 4 5 6 >;
         };
+
+        // F4Combo{ 
+        //     timeout-ms = <20>;
+        //     key-positions = <4 18>;
+        //     bindings = <&kp F4>;
+        //     layers = < 0 1 2 3 4 5 6 >;
+        // };
+
+        FKey_COMBO(F1, 1, 15, &kp F1, 0 1 2 3 4 5 6)
+        FKey_COMBO(F2, 2, 16, &kp F2, 0 1 2 3 4 5 6)
+        FKey_COMBO(F3, 3, 17, &kp F3, 0 1 2 3 4 5 6)
+        FKey_COMBO(F4, 4, 18, &kp F4, 0 1 2 3 4 5 6)
+        FKey_COMBO(F5, 5, 19, &kp F5, 0 1 2 3 4 5 6)
+        FKey_COMBO(F6, 6, 20, &kp F6, 0 1 2 3 4 5 6)
+        FKey_COMBO(F7, 7, 21, &kp F7, 0 1 2 3 4 5 6)
+        FKey_COMBO(F8, 8, 22, &kp F8, 0 1 2 3 4 5 6)
+        FKey_COMBO(F9, 9, 23, &kp F9, 0 1 2 3 4 5 6)
+        FKey_COMBO(F10, 10, 24, &kp F10, 0 1 2 3 4 5 6)
+        FKey_COMBO(F11, 11, 25, &kp F11, 0 1 2 3 4 5 6)
+        FKey_COMBO(F12, 12, 26, &kp F12, 0 1 2 3 4 5 6)
+        /*
+        #include <print>
+        int main() {
+            for (short i = 0; i < 12; i++) std::println("        FKey_COMBO(F{}, {}, {}, &kp F{}, 0 1 2 3 4 5 6)", 1+i, 1+i, 15+i, 1+i);
+            return 0;
+        }
+        */
     };  
 
     keymap {
@@ -272,7 +307,7 @@
 
         fnLayer { // Layer 3 | fn Layer (imcomplete)
             bindings = <
-                &kp GRAVE  &kp F1       &kp F2       &kp F3       &kp F4       &kp F5       &kp F6       &kp F7 &kp F8 &kp F9   &kp F10 &kp C_VOL_UP &kp C_VOL_DN &kp DEL
+                &kp GRAVE  &kp F1       &kp F2       &kp F3       &kp F4       &kp F5       &kp F6       &kp F7 &kp F8 &kp F9   &kp F10 &kp C_VOL_DN &kp C_VOL_UP &kp DEL
                 &bt BT_CLR &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4 &out OUT_TOG &trans &trans &trans   &trans  &trans       &trans       &kp C_PLAY_PAUSE
                 &trans     &trans       &trans       &natuIM_zhQt &tog 6       &trans       &trans       &trans &trans &trans   &trans  &trans       &kp PG_DN    &trans
                 &trans     &trans       &trans       &trans       &trans       &trans       &trans       &trans &trans &trans   &trans  &kp PAGE_UP  &trans       &tog 1
