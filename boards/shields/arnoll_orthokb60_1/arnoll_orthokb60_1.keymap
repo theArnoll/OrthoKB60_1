@@ -89,7 +89,7 @@
             bindings = <&kp>, <&layoutShift_Ctrl_Spc>;
         };
 
-        ht_tp: ht_tp {
+        holdTap: holdTap {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
@@ -290,7 +290,7 @@
                 &kp TAB   &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I     &kp O   &kp P    &kp LBKT  &kp RBKT  &kp BSLH
                 &kp CAPS  &kp A  &kp S  &kp D  &kp F  &kp G  &kp H  &kp J  &kp K     &kp L   &kp SEMI &kp SQT   &kp END   &kp ENTER
                 &kp LSHFT &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA &kp DOT &kp FSLH &kp HOME  &kp UP    &layoutShift_tapShift RSHIFT 0
-                &kp LCTRL &kp LGUI &kp LALT             &kp SPACE           &ht_tp RCTRL F13 &mo 3    &kp LEFT  &kp DOWN  &kp RIGHT
+                &kp LCTRL &kp LGUI &kp LALT             &kp SPACE           &holdTap RCTRL F13 &mo 3    &kp LEFT  &kp DOWN  &kp RIGHT
             >;
         };
 
@@ -300,7 +300,7 @@
                 &kp TAB   &kp Q  &kp W  &kp E  &kp R  &kp T  &kp Y  &kp U  &kp I     &kp O   &kp P    &kp LBKT  &kp RBKT  &kp BSLH
                 &kp CAPS  &kp A  &kp S  &kp D  &kp F  &kp G  &kp H  &kp J  &kp K     &kp L   &kp SEMI &kp SQT   &kp END   &kp ENTER
                 &kp LSHFT &kp Z  &kp X  &kp C  &kp V  &kp B  &kp N  &kp M  &kp COMMA &kp DOT &kp FSLH &kp HOME  &kp UP    &layoutShift_tapCaps RSHIFT 0
-                &kp LCTRL &kp LALT &kp LGUI             &kp SPACE              &ht_tp RCTRL F13 &mo 4 &kp LEFT  &kp DOWN  &kp RIGHT
+                &kp LCTRL &kp LALT &kp LGUI             &kp SPACE              &holdTap RCTRL F13 &mo 4 &kp LEFT  &kp DOWN  &kp RIGHT
             >;
         };
 
@@ -310,7 +310,7 @@
                 &kp TAB    &kp SQT &kp COMMA &kp DOT &kp P &kp Y &kp F &kp G &kp C &kp R   &kp L  &kp FSLH  &kp EQUAL &kp BSLH
                 &kp CAPS   &kp A   &kp O  &kp E  &kp U  &kp I  &kp D  &kp H  &kp T &kp N   &kp S  &kp MINUS &kp END   &kp ENTER 
                 &kp LSHFT &kp SEMI &kp Q  &kp J  &kp K  &kp X  &kp B  &kp M  &kp W &kp V   &kp Z  &kp HOME  &kp UP    &trans
-                &trans    &trans   &trans              &kp SPACE           &ht_tp RCTRL F13 &trans &kp LEFT &kp DOWN  &kp RIGHT
+                &trans    &trans   &trans              &kp SPACE           &holdTap RCTRL F13 &trans &kp LEFT &kp DOWN  &kp RIGHT
             >;
         };
 
