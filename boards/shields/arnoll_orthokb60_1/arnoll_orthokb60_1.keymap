@@ -60,7 +60,7 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "balanced";
-            tapping-term-ms = <200>;
+            tapping-term-ms = <100>;
             //     long hold  short tap
             bindings = <&kp>, <&layoutShift_tShift>;
         };
@@ -69,7 +69,7 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "balanced";
-            tapping-term-ms = <200>;
+            tapping-term-ms = <100>;
             bindings = <&kp>, <&layoutShift_tCaps>;
         };
 
@@ -93,7 +93,7 @@
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "tap-preferred";
-            tapping-term-ms = <200>;
+            tapping-term-ms = <125>;
             bindings = <&kp>, <&kp>;
             display-name = "F13or19/RCtrl"; // "Layer-Tap";
         }; // https://v0-3-branch.zmk.dev/docs/keymaps/behaviors/hold-tap#custom-hold-tap-examples
@@ -336,11 +336,11 @@
 
         fn2Layer { // Layer 5 | fn2 Layer
             bindings = <
-                &studio_unlock &kp F14   &kp F15   &kp F16     &kp F17   &kp F18 &kp F19 &kp F20 &kp F21 &kp F22  &kp F23 &kp F11 &kp F12   &trans
-                &trans         &tog 7    &tog 8    &tog 9      &tog 10   &trans  &trans  &trans  &trans  &trans   &trans  &trans  &trans    &trans
-                &kp LS(HOME)   &kp LC(A) &kp LC(S) &kp LS(END) &trans    &trans  &trans  &trans  &trans  &trans   &trans  &trans  &trans    &trans
-                &trans         &kp LC(Z) &kp LC(X) &kp LC(C)   &kp LC(V) &trans  &trans  &trans  &trans  &trans   &trans  &trans  &trans    &trans
-                &trans         &trans    &kp RALT                        &trans                            &kp RALT &trans  &trans  &kp GLOBE &trans
+                &studio_unlock &kp F14       &kp F15      &kp F16     &kp F17     &kp F18 &kp F19 &kp F20 &kp F21 &kp F22 &kp F23 &kp F11 &kp F12 &trans
+                &trans         &tog 7        &tog 8       &tog 9      &tog 10     &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &kp LS(HOME)   &kp LC(A)     &kp LC(SEMI) &kp LS(END) &trans      &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans         &kp LC(SLASH) &kp LC(B) &kp LC(I)      &kp LC(DOT) &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+                &trans         &trans    &kp RALT                           &trans                               &kp RALT &trans  &trans  &kp GLOBE &trans
             >;
         };
 
@@ -349,7 +349,7 @@
                 &trans  &trans &trans &trans &trans &trans &trans &kp KP_NUM &kp KP_DIVIDE &kp KP_MULTIPLY &kp BACKSPACE &trans &trans &trans
                 &trans  &trans &trans &trans &trans &trans &trans &kp KP_N7  &kp KP_N8     &kp KP_N9       &kp KP_MINUS  &trans &trans &trans
                 &trans  &trans &trans &trans &tog 6 &trans &trans &kp KP_N4  &kp KP_N5     &kp KP_N6       &kp KP_PLUS   &trans &trans &trans
-                &trans  &trans &trans &trans &trans &trans &trans &kp KP_N1  &kp KP_N2     &kp KP_N1       &kp KP_ENTER  &trans &trans &trans
+                &trans  &trans &trans &trans &trans &trans &trans &kp KP_N1  &kp KP_N2     &kp KP_N3       &kp KP_ENTER  &trans &trans &trans
                 &trans  &trans &kp RALT                    &kp KP_N0                       &kp KP_DOT      &trans        &trans &trans &trans
             >;
         };
