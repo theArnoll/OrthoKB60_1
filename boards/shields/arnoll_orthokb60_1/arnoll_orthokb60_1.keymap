@@ -276,7 +276,7 @@
         fn2Combo { 
             timeout-ms = <40>;
             key-positions = <61 62>;
-            bindings = <&to 5>;
+            bindings = <&mo 5>;
             layers = < 0 1 7 8 9 >;
         };
     };  
