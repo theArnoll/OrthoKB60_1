@@ -92,7 +92,7 @@
         holdTap: holdTap {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "tap-preferred";
+            flavor = "balanced"; // "tap-preferred";
             tapping-term-ms = <125>;
             bindings = <&kp>, <&kp>;
             display-name = "F13or19/RCtrl"; // "Layer-Tap";
@@ -346,11 +346,11 @@
 
         NumpadLayer { // Layer 6 | Keypad Layer
             bindings = <
-                &trans  &trans &trans &trans &trans &trans &trans &kp KP_NUM &kp KP_DIVIDE &kp KP_MULTIPLY &kp BACKSPACE &trans &trans &trans
-                &trans  &trans &trans &trans &trans &trans &trans &kp KP_N7  &kp KP_N8     &kp KP_N9       &kp KP_MINUS  &trans &trans &trans
-                &trans  &trans &trans &trans &tog 6 &trans &trans &kp KP_N4  &kp KP_N5     &kp KP_N6       &kp KP_PLUS   &trans &trans &trans
-                &trans  &trans &trans &trans &trans &trans &trans &kp KP_N1  &kp KP_N2     &kp KP_N3       &kp KP_ENTER  &trans &trans &trans
-                &trans  &trans &kp RALT                    &kp KP_N0                       &kp KP_DOT      &trans        &trans &trans &trans
+                &trans  &trans &trans &trans &trans &trans &trans &kp KP_NUM &kp KP_DIVIDE &kp KP_MULTIPLY &kp BACKSPACE &trans       &trans &trans
+                &trans  &trans &trans &trans &trans &trans &trans &kp KP_N7  &kp KP_N8     &kp KP_N9       &kp KP_MINUS  &trans       &trans &trans
+                &trans  &trans &trans &trans &tog 6 &trans &trans &kp KP_N4  &kp KP_N5     &kp KP_N6       &kp KP_PLUS   &kp KP_ENTER &trans &trans
+                &trans  &trans &trans &trans &trans &trans &trans &kp KP_N1  &kp KP_N2     &kp KP_N3       &kp KP_ENTER  &trans       &trans &trans
+                &trans  &trans &kp RALT                    &kp KP_N0                       &kp KP_DOT      &trans        &trans       &trans &trans
             >;
         };
 
